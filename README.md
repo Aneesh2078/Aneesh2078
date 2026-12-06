@@ -2,7 +2,7 @@
 
 ### Full Stack Developer | Building at [VarSync](https://varsync.in)
 
-I build scalable web platforms, cross-platform mobile apps, and digital solutions that solve real-world problems.
+Building modern web and mobile applications with a focus on innovation, performance, and user experience.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-aneesh.varsync.in-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aneesh.varsync.in/)
 [![VarSync](https://img.shields.io/badge/VarSync-Syncing%20Ideas%2C%20Building%20Futures-111827?style=for-the-badge)](https://varsync.in)
@@ -40,12 +40,12 @@ A technology venture focused on helping businesses grow through digital solution
 
 ## 💡 Featured Projects
 
-| Logo | Project | Description | Link |
-|:---:|:---|:---|:---:|
-| <img src="https://raw.githubusercontent.com/Aneesh2078/aneesh-portfolio/main/src/assets/dms_logo.png" width="36" alt="DMS Logo" /> | **DMS (Disaster Management System)** | Full-stack crisis response portal with 11 modules, 14 Mongoose models &amp; JWT RBAC | [Live ↗](https://dms-hub.vercel.app/auth) |
-| <img src="https://raw.githubusercontent.com/Aneesh2078/aneesh-portfolio/main/src/assets/autoconnect.png" width="36" alt="AutoConnect Logo" /> | **AutoConnect** | Cross-platform real-time auto-rickshaw ride booking mobile app | [Repo ↗](https://github.com/VishwambharBK/autoconnect) |
-| <img src="https://raw.githubusercontent.com/Aneesh2078/aneesh-portfolio/main/public/logo.svg" width="36" alt="Portfolio Logo" /> | **Developer Portfolio** | High-performance responsive portfolio built with React, Tailwind CSS &amp; Vite | [Live ↗](https://aneesh.varsync.in/) |
-| <img src="https://raw.githubusercontent.com/Aneesh2078/aneesh-portfolio/main/src/assets/todolist.svg" width="36" alt="Todo List Logo" /> | **Todo List App** | Task manager with add, delete, and status tracking using React Hooks | [Live ↗](https://my-todo-hub.vercel.app/) |
+| Project | Description | Link |
+|:---|:---|:---:|
+| 🚨 **DMS (Disaster Management System)** | Full-stack crisis response portal with 11 modules, 14 Mongoose models &amp; JWT RBAC | [Live ↗](https://dms-hub.vercel.app/auth) |
+| 🛺 **AutoConnect** | Cross-platform real-time auto-rickshaw ride booking mobile app | [Repo ↗](https://github.com/VishwambharBK/autoconnect) |
+| 🌐 **Developer Portfolio** | High-performance responsive portfolio built with React, Tailwind CSS &amp; Vite | [Live ↗](https://aneesh.varsync.in/) |
+| 📝 **Todo List App** | Task manager with add, delete, and status tracking using React Hooks | [Live ↗](https://my-todo-hub.vercel.app/) |
 
 ## 🏆 Achievements &amp; Certifications
 
@@ -55,9 +55,9 @@ A technology venture focused on helping businesses grow through digital solution
 - 📜 **The Joy of Computing using Python** — NPTEL Elite Certificate (IIT Madras · `80/100`)
 - 📜 **Fundamentals of Object Oriented Programming** — NPTEL Elite Certificate (IIT Roorkee · `66%`)
 
-
----
-
 <p align="center">
-  ⭐ If you like my work, consider starring my repositories!
+  <b>Turning ideas into reality, one project at a time. 🚀</b>
+</p>
+<p align="center">
+  ⭐ Always Learning | Always Building 🚀
 </p>
