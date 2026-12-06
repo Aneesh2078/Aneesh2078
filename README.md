@@ -25,10 +25,30 @@ Building modern web and mobile applications with a focus on innovation, performa
 
 ## 🛠️ Tech Stack
 
+### 💻 Frontend Development
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,tailwind,vite,python,java,mongodb,postgres,git,github,vscode,postman,androidstudio&perline=7" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite&perline=7" />
 </p>
 
+### 🖥️ Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,php,java,python&perline=7" />
+</p>
+
+### 📱 Mobile Development
+<p>
+  <img src="https://skillicons.dev/icons?i=androidstudio,flutter,dart&perline=7" />
+</p>
+
+### 🗄️ Database & Cloud
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase,supabase&perline=7" />
+</p>
+
+### 🛠️ Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&perline=7" />
+</p>
 ## 🏢 Building at VarSync
 
 **[VarSync](https://varsync.in)** | *Syncing ideas, building futures.*
@@ -60,7 +80,7 @@ A technology venture focused on helping businesses grow through digital solution
 - 📜 **Fundamentals of Object Oriented Programming** — NPTEL Elite Certificate (IIT Roorkee · `66%`)
 
 <p align="center">
-  <b>Turning ideas into reality, one project at a time. 🚀</b>
+  <b>Turning ideas into reality, one project at a time. </b>
 </p>
 <p align="center">
   ⭐ Always Learning | Always Building 🚀
