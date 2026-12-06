@@ -77,12 +77,12 @@
 
 ## 📌 Featured Projects
 
-| Project | Tech Stack | Highlights | Links |
-| :--- | :--- | :--- | :--- |
-| **DMS (Disaster Management System)** | `React.js` `Node.js` `Express.js` `MongoDB` `Tailwind CSS` `Leaflet` | Full-stack crisis response portal with 11 modules, 14 Mongoose models, JWT RBAC, and real-time emergency coordination. | [Live](https://dms-hub.vercel.app/auth) · [Code](https://github.com/Aneesh2078/DMS) |
-| **AutoConnect** | `React Native CLI` `Supabase` `PostgreSQL` `OpenStreetMap` | Cross-platform real-time auto-rickshaw ride booking mobile app with live tracking and driver matching. | [Code](https://github.com/VishwambharBK/autoconnect) |
-| **Developer Portfolio** | `React.js` `Tailwind CSS` `Vite` `Framer Motion` | Responsive personal portfolio with SEO structured data, interactive animations, and Vercel serverless contact API. | [Live](https://aneesh.varsync.in/) |
-| **Todo List App** | `React.js` `CSS` `React Hooks` | Clean task management web app with add, delete, and status-tracking workflows. | [Live](https://my-todo-hub.vercel.app/) · [Code](https://github.com/Aneesh2078/TODO-app) |
+| Logo | Project | Tech Stack | Highlights | Links |
+| :---: | :--- | :--- | :--- | :--- |
+| <img src="https://raw.githubusercontent.com/Aneesh2078/aneesh-portfolio/main/src/assets/dms_logo.png" width="48" alt="DMS Logo"/> | **DMS (Disaster Management System)** | `React.js` `Node.js` `Express.js` `MongoDB` `Tailwind CSS` `Leaflet` | Full-stack crisis response portal with 11 modules, 14 Mongoose models, JWT RBAC, and real-time emergency coordination. | [Live](https://dms-hub.vercel.app/auth) · [Code](https://github.com/Aneesh2078/DMS) |
+| <img src="https://raw.githubusercontent.com/Aneesh2078/aneesh-portfolio/main/src/assets/autoconnect.png" width="48" alt="AutoConnect Logo"/> | **AutoConnect** | `React Native CLI` `Supabase` `PostgreSQL` `OpenStreetMap` | Cross-platform real-time auto-rickshaw ride booking mobile app with live tracking and driver matching. | [Code](https://github.com/VishwambharBK/autoconnect) |
+| <img src="https://raw.githubusercontent.com/Aneesh2078/aneesh-portfolio/main/public/logo.svg" width="48" alt="Portfolio Logo"/> | **Developer Portfolio** | `React.js` `Tailwind CSS` `Vite` `Framer Motion` | Responsive personal portfolio with SEO structured data, interactive animations, and Vercel serverless contact API. | [Live](https://aneesh.varsync.in/) |
+| <img src="https://raw.githubusercontent.com/Aneesh2078/aneesh-portfolio/main/src/assets/todolist.svg" width="48" alt="Todo List Logo"/> | **Todo List App** | `React.js` `CSS` `React Hooks` | Clean task management web app with add, delete, and status-tracking workflows. | [Live](https://my-todo-hub.vercel.app/) · [Code](https://github.com/Aneesh2078/TODO-app) |
 
 ---
 
