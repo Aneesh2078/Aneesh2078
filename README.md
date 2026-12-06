@@ -96,15 +96,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aneesh2078&show_icons=true&theme=tokyonight&hide_border=true&bg_color=040b16&title_color=38bdf8&icon_color=3b82f6" alt="Aneesh's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aneesh2078&layout=compact&theme=tokyonight&hide_border=true&bg_color=040b16&title_color=38bdf8" alt="Top Languages" height="165" />
-</p>
-
----
-
 <p align="center">
   ⭐ Always Learning | Always Building 🚀
 </p>
