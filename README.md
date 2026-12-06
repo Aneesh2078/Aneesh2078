@@ -1,7 +1,7 @@
 # Hey, I'm Aneesh Bhat 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=React.js+Developer;Full+Stack+Developer;Software+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=React.js+Developer;Full+Stack+Developer;Software+Developer;Frontend+Developer;Web+Application+Developer" alt="Typing SVG" />
 </p>
 
 ### Full Stack Developer | Building at [VarSync](https://varsync.in)
